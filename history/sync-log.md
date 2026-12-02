@@ -7543,3 +7543,20 @@ Every calendar change this job made. Times only.
 | updated | work → personal | 2026-12-22T01:30:00+05:30 | 2026-12-22T02:00:00+05:30 |
 | updated | work → personal | 2026-12-29T01:30:00+05:30 | 2026-12-29T02:00:00+05:30 |
 | updated | work → personal | 2026-12-03T03:00:00+05:30 | 2026-12-03T03:30:00+05:30 |
+
+## 2026-12-02T15:27:12.563Z
+
+| action | direction | event start | event end |
+| --- | --- | --- | --- |
+| updated | work → personal | 2026-12-23T20:00:00+05:30 | 2026-12-23T21:00:00+05:30 |
+| updated | work → personal | 2026-12-10T00:00:00+05:30 | 2026-12-10T00:30:00+05:30 |
+| updated | work → personal | 2026-12-17T00:00:00+05:30 | 2026-12-17T00:30:00+05:30 |
+| updated | work → personal | 2026-12-24T00:00:00+05:30 | 2026-12-24T00:30:00+05:30 |
+| updated | work → personal | 2026-12-31T00:00:00+05:30 | 2026-12-31T00:30:00+05:30 |
+| updated | work → personal | 2026-12-08T01:30:00+05:30 | 2026-12-08T02:00:00+05:30 |
+| updated | work → personal | 2026-12-15T01:30:00+05:30 | 2026-12-15T02:00:00+05:30 |
+| updated | work → personal | 2026-12-22T01:30:00+05:30 | 2026-12-22T02:00:00+05:30 |
+| updated | work → personal | 2026-12-29T01:30:00+05:30 | 2026-12-29T02:00:00+05:30 |
+| updated | work → personal | 2026-12-03T03:00:00+05:30 | 2026-12-03T03:30:00+05:30 |
+| updated | work → personal | 2026-12-15T00:00:00+05:30 | 2026-12-15T00:15:00+05:30 |
+| deleted | work → personal | 2026-12-28T23:45:00+05:30 | 2026-12-29T00:30:00+05:30 |
