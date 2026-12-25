@@ -8451,3 +8451,15 @@ Every calendar change this job made. Times only.
 | updated | work → personal | 2027-01-14T00:00:00+05:30 | 2027-01-14T00:30:00+05:30 |
 | updated | work → personal | 2027-01-21T00:00:00+05:30 | 2027-01-21T00:30:00+05:30 |
 | updated | work → personal | 2026-12-29T01:30:00+05:30 | 2026-12-29T02:00:00+05:30 |
+
+## 2026-12-25T04:42:31.435Z
+
+| action | direction | event start | event end |
+| --- | --- | --- | --- |
+| updated | work → personal | 2027-01-05T01:30:00+05:30 | 2027-01-05T02:00:00+05:30 |
+| updated | work → personal | 2027-01-12T01:30:00+05:30 | 2027-01-12T02:00:00+05:30 |
+| updated | work → personal | 2027-01-19T01:30:00+05:30 | 2027-01-19T02:00:00+05:30 |
+| updated | work → personal | 2027-01-07T00:00:00+05:30 | 2027-01-07T00:30:00+05:30 |
+| updated | work → personal | 2027-01-14T00:00:00+05:30 | 2027-01-14T00:30:00+05:30 |
+| updated | work → personal | 2027-01-21T00:00:00+05:30 | 2027-01-21T00:30:00+05:30 |
+| updated | work → personal | 2026-12-29T01:30:00+05:30 | 2026-12-29T02:00:00+05:30 |
